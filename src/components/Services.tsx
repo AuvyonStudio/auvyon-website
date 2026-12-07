@@ -265,7 +265,7 @@ function ServiceModal({ service, onClose, onCta }: { service: Service; onClose: 
           type="button"
           onClick={onClose}
           aria-label="Close"
-          className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center border border-white/[0.08] text-steel-400 transition-colors duration-300 hover:border-white/20 hover:text-silver"
+          className="absolute right-4 top-4 z-10 flex h-9 w-9 touch-manipulation items-center justify-center border border-white/[0.08] text-steel-400 transition-colors duration-300 hover:border-white/20 hover:text-silver"
         >
           <X size={16} strokeWidth={1.5} />
         </button>

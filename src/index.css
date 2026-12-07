@@ -75,7 +75,7 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .animate-float, .animate-float-slow, .animate-drift, .animate-shimmer, .animate-fade-up, .animate-fade-in {
+  .animate-float, .animate-float-slow, .animate-drift, .animate-shimmer, .animate-fade-up, .animate-fade-in, .animate-sweep {
     animation: none !important;
   }
   * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }

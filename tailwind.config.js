@@ -38,6 +38,7 @@ export default {
         'float-slow': 'floatSlow 14s ease-in-out infinite',
         drift: 'drift 12s ease-in-out infinite',
         shimmer: 'shimmer 6s ease-in-out infinite',
+        sweep: 'sweep 11s cubic-bezier(0.4,0,0.2,1) infinite',
       },
       keyframes: {
         fadeUp: {
@@ -63,6 +64,10 @@ export default {
         shimmer: {
           '0%,100%': { opacity: '0.4' },
           '50%': { opacity: '0.85' },
+        },
+        sweep: {
+          '0%': { transform: 'translateX(-120%) skewX(-12deg)' },
+          '55%,100%': { transform: 'translateX(220%) skewX(-12deg)' },
         },
       },
     },

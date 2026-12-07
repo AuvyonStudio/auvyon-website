@@ -62,7 +62,14 @@ export default function Footer() {
             </div>
             <ul className="mt-5 space-y-3">
               <li>
-                <a href="mailto:hello@auvyon.com" className="text-sm text-steel-300 transition-colors hover:text-silver">
+                <a
+                  href="#contact"
+                  onClick={(event) => {
+                    event.preventDefault();
+                    handleNav('#contact');
+                  }}
+                  className="text-sm text-steel-300 transition-colors hover:text-silver"
+                >
                   hello@auvyon.com
                 </a>
               </li>

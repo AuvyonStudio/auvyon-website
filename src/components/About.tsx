@@ -1,4 +1,5 @@
 import { useReveal } from '@/hooks/useReveal';
+import aboutArtwork from '@/assets/AUVYON_About_Final.png';
 
 export default function About() {
   const { ref, visible } = useReveal<HTMLDivElement>();
@@ -8,7 +9,7 @@ export default function About() {
       <div className="absolute inset-0 grid-lines opacity-30" />
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="grid gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-16">
-          {/* Left: heading + abstract mark */}
+          {/* Left: heading + emblem sculpture */}
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-steel-500/50" />
@@ -20,18 +21,26 @@ export default function About() {
               A Studio Built Around What's Possible.
             </h2>
 
-            {/* Abstract founder mark — no photo */}
-            <div className="mt-12 hidden lg:block">
-              <div className="relative h-48 w-full max-w-sm border border-white/[0.06] bg-gradient-to-br from-graphite-800 to-obsidian">
-                <div className="absolute inset-0 grid-lines opacity-40" />
-                <svg viewBox="0 0 320 180" className="absolute inset-0 h-full w-full" fill="none">
-                  <circle cx="160" cy="90" r="40" stroke="rgba(229,231,235,0.12)" strokeWidth="0.5" />
-                  <circle cx="160" cy="90" r="60" stroke="rgba(229,231,235,0.08)" strokeWidth="0.5" />
-                  <circle cx="160" cy="90" r="80" stroke="rgba(229,231,235,0.05)" strokeWidth="0.5" />
-                  <path d="M120 90 L200 90 M160 50 L160 130" stroke="rgba(229,231,235,0.15)" strokeWidth="0.5" />
-                  <circle cx="160" cy="90" r="2" fill="rgba(229,231,235,0.7)" />
-                </svg>
-                <div className="absolute bottom-3 left-4 font-mono text-[9px] uppercase tracking-[0.3em] text-steel-500">
+            {/* THE VISION — 3D emblem sculpture, no photo */}
+            <div className="mt-10 flex justify-center lg:mt-12 lg:justify-start">
+              <div
+                className="relative h-72 w-full max-w-[340px] overflow-hidden border border-white/[0.06] bg-gradient-to-br from-graphite-800 to-obsidian sm:h-80 sm:max-w-[360px] lg:h-60 lg:max-w-[400px]"
+              >
+                <img
+                  src={aboutArtwork}
+                  alt="AUVYON Studio interior with the AUVYON emblem"
+                  className="absolute inset-5 h-[calc(100%-40px)] w-[calc(100%-40px)] object-contain"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                {/* THE VISION label */}
+                <div className="absolute right-3 top-1 text-right">
+                  <div className="font-mono text-[9px] uppercase tracking-[0.3em] text-steel-300">
+                    THE VISION
+                  </div>
+                </div>
+                <div className="absolute bottom-1 left-3 font-mono text-[9px] uppercase tracking-[0.3em] text-steel-400">
                   Founder-Led / Independent
                 </div>
               </div>
